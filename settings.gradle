@@ -1,4 +1,13 @@
-pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+git pull
+unzip -o Punie-TikTok-Tool-V3.zip
+git add .
+git commit -m "Update Punie V3"
+git pushgit pull
+unzip -o Punie-TikTok-Tool-V3.zip
+git add .
+git commit -m "Update Punie V3"
+git push
+ pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
 dependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories { google(); mavenCentral() } }
 rootProject.name = 'PunieTikTokTool'
 include ':app'
