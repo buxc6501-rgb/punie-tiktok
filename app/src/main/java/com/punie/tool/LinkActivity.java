@@ -1,0 +1,3 @@
+package com.punie.tool;
+import android.app.*;import android.os.*;import android.widget.*;
+public class LinkActivity extends Activity {public void onCreate(Bundle b){super.onCreate(b);EditText e=new EditText(this);e.setHint("Dán liên kết TikTok");new AlertDialog.Builder(this).setTitle("Lưu liên kết").setView(e).setPositiveButton("Lưu",(d,w)->{String s=e.getText().toString().trim();if(!s.isEmpty()){android.content.SharedPreferences p=getSharedPreferences("data",0);p.edit().putString("links",p.getString("links","")+s+"\n").apply();}finish();}).setNegativeButton("Hủy",(d,w)->finish()).setOnCancelListener(d->finish()).show();}}
