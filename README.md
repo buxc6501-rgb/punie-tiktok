@@ -1,6 +1,2 @@
-# Punie TikTok Tool
-Tạo repository GitHub, tải toàn bộ nội dung project lên (bao gồm .github/workflows/build.yml). Vào Actions > Build APK > Run workflow. Khi thành công, tải artifact Punie-TikTok-APK và giải nén APK.
-Bản hỗ trợ thủ công: người dùng tự xem, lướt, tim, follow, đăng bình luận; bảng nổi có đếm video thủ công, sao chép mẫu bình luận và lưu link bằng cách dán. Không có bot hay quyền trợ năng. Chưa kiểm thử build hoặc thiết bị.
-
-## V2
-Nhập nội dung bình luận trong màn hình chính, nhấn Lưu bình luận. Nút Copy bình luận trên bảng nổi sử dụng nội dung mới ngay cả khi bảng đang mở. Dán và gửi thủ công trong TikTok.
+# Punie Modz V4
+Cập nhật từ V3. Bảng nổi neon, kéo/thu nhỏ, ON/OFF, đồng hồ, reset, bộ đếm lưu theo thao tác cuộn hoàn tất (không xác minh video xem hết). Mặc định 60 giây nếu chưa có cài đặt cũ. Tim/follow thủ công; nút hỗ trợ tạm dừng cuộn. Bình luận sao chép thủ công, link dán thủ công. Không có tự động tương tác. Build bằng GitHub Actions như V3. Chưa kiểm thử build hoặc thiết bị.
